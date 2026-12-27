@@ -9,10 +9,10 @@ A lightweight, PRM-free adaptive inference framework for compact RLVR reasoning 
 ## Research Overview
 
 Modern reasoning models improve mathematical accuracy through step-by-step chains of thought (CoT) and multi-path sampling, but fixed test-time compute wastes resources in two distinct ways:
-1. **Intra-trajectory overthinking** — single reasoning traces become needlessly long and can degrade accuracy.
-2. **Inter-trajectory over-sampling** — fixed multi-path methods run the same number of parallel rollouts on easy and hard queries alike.
+1. **Intra-trajectory overthinking** - single reasoning traces become needlessly long and can degrade accuracy.
+2. **Inter-trajectory over-sampling** - fixed multi-path methods run the same number of parallel rollouts on easy and hard queries alike.
 
-**Central Question:** *Can a model's own uncertainty guide how much computation it spends at test time — curbing both overly long single traces and unnecessary parallel attempts — to cut inference cost without sacrificing accuracy?*
+**Central Question:** *Can a model's own uncertainty guide how much computation it spends at test time - curbing both overly long single traces and unnecessary parallel attempts - to cut inference cost without sacrificing accuracy?*
 
 Beyond overall Pareto efficiency, this project explicitly tests whether initial uncertainty ($\bar{H}$) actually predicts the marginal benefit of extra computation ($\Delta\text{Acc} = \texttt{cons@k} - \texttt{pass@1}$), separating **recoverable uncertainty** from **unrecoverable capacity limits**.
 
@@ -109,7 +109,7 @@ pip install torch transformers datasets vllm sympy math-verify \
 | `cisc@4` | 0.440 | 0.395 | 13,236.7 | 0.0185 | *pending backfill* | 7,983.2 |
 | `fixed_cons@8` | 0.480 | 0.380 | 26,629.8 | 0.0479 | `1.70e+15` | 12,785.1\* |
 | `cisc@8` | 0.480 | 0.380 | 26,629.8 | 0.0479 | `1.70e+15` | 12,785.1\* |
-| `reasc` / `case` / `adaptive_proposed` | *in progress* | — | — | — | — | — |
+| `reasc` / `case` / `adaptive_proposed` | *in progress* | - | - | - | - | - |
 
 *\*`fixed_cons@8` and `cisc@8` share a single `pool@8` generation pass (12,785.1 s total).*
 
