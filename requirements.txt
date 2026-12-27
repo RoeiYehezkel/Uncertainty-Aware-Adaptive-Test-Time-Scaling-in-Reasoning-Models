@@ -1,0 +1,22 @@
+# Core inference & model loading
+torch
+transformers
+accelerate
+vllm
+bitsandbytes
+
+# Datasets & math verification
+datasets
+sympy
+math-verify
+
+# Hardware telemetry & progress tracking
+psutil
+nvidia-ml-py
+tqdm
+
+# Data analysis & visualization
+numpy
+pandas
+matplotlib
+seaborn
